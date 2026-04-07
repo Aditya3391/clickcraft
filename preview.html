@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClickXCraft</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(-45deg, #0d0d0d, #1a1a1a, #111, #000);
+  background-size: 400% 400%;
+  animation: bg 10s ease infinite;
+  color: white;
+}
+
+@keyframes bg {
+  0% {background-position: 0%}
+  50% {background-position: 100%}
+  100% {background-position: 0%}
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+nav h1 {
+  color: #ff4d00;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 60px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero span {
+  color: #ff4d00;
+}
+
+.hero p {
+  margin: 20px 0;
+  opacity: 0.7;
+  max-width: 500px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #ff4d00;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff4d00;
+}
+
+/* SERVICES */
+.services {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  perspective: 1000px;
+}
+
+.card {
+  width: 260px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* PORTFOLIO */
+.portfolio {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.testimonials h2 span {
+  color: #4da3ff;
+}
+
+.sub {
+  opacity: 0.7;
+  margin-bottom: 40px;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.t-card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.t-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(77,163,255,0.3);
+}
+
+/* CTA */
+.cta {
+  padding: 80px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.5;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>ClickXCraft</h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Create <span>Premium Content</span></h1>
+  <p>We craft videos, thumbnails & scripts that make your content stand out.</p>
+
+  <a href="mailto:meenabadola17@gmail.com">
+    <button class="btn">Contact via Gmail</button>
+  </a>
+</section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+
+  <div class="cards">
+    <div class="card" data-aos="fade-up">
+      <h3>🎬 Video Editing</h3>
+      <p>₹1000 / video</p>
+    </div>
+
+    <div class="card" data-aos="fade-up">
+      <h3>🖼️ Thumbnail Design</h3>
+      <p>₹500 / thumbnail</p>
+    </div>
+
+    <div class="card" data-aos="fade-up">
+      <h3>✍️ Script Writing</h3>
+      <p>₹200 / script</p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio">
+  <h2>Our Work</h2>
+  <div class="cards">
+    <div class="card">Sample Edit</div>
+    <div class="card">Thumbnail Design</div>
+    <div class="card">Script Work</div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2>What Creators <span>Say</span></h2>
+  <p class="sub">Real results from real YouTubers.</p>
+
+  <div class="testimonial-grid">
+    <div class="t-card">⭐⭐⭐⭐⭐<p>Great edits boosted my CTR massively.</p></div>
+    <div class="t-card">⭐⭐⭐⭐⭐<p>500K views in a week. Insane quality.</p></div>
+    <div class="t-card">⭐⭐⭐⭐⭐<p>1M+ Shorts consistently.</p></div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Ready to Work Together?</h2>
+  <p>Email me directly:</p>
+  <br>
+  <a href="mailto:meenabadola17@gmail.com">
+    <button class="btn">Send Email</button>
+  </a>
+</section>
+
+<footer>
+  © 2026 ClickXCraft. All rights reserved.
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>
